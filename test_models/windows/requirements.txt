@@ -1,0 +1,2 @@
+ultralytics==8.4.224
+matplotlib>=3.7,<4
